@@ -37,6 +37,7 @@ Based on the work of [JongHun.Lee](https://hackaday.io/project/190126-brother-la
 | black                                       | white                  |          | TZe-S211  | TZe-S221  | TZe-S231           | TZe-S241   | TZe-S251   | TZe-S261  |
 | black                                       | transparent            |          |           | TZe-S121  | TZe-S131           | TZe-S141   | TZe-S151   |           |
 | black                                       | yellow                 |          |           | TZe-S621  | TZe-S631           | TZe-S641   | TZe-S651   |           |
+|                                             |                        |          |           |           |                    | 0011 00110 |            |           |
 | FLUORESCENT LAMINATED - 5 METRES            |                        |          |           |           |                    |            |            |           |
 | black                                       | fluorescent orange     |          |           |           | TZe-B31            |            | TZe-B51    |           |
 | black                                       | fluorescent yellow     |          |           |           | TZe-C31            |            | TZe-C51    |           |
@@ -80,4 +81,4 @@ Based on the work of [JongHun.Lee](https://hackaday.io/project/190126-brother-la
 | Ink colour                                  | Tape colour            |          | 5.8 mm    | 8.8 mm    | 11.7 mm            | 17.7 mm    | 23.6 mm    |           |
 | HEAT SHRINK TUBE, NON LAMINATED - 1.5M      |                        |          |           |           |                    |            |            |           |
 | black                                       | white                  |          | HSe-211   | HSe-221   | HSe-231            | HSe-241    | HSe-251    |           |
-|                                             |                        |          |           |           |                    | 0000 00101 |            |           |
+|                                             |                        |          | 0001 00101 |           |                    | 0000 00101 |            |           |
